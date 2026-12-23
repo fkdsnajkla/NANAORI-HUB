@@ -13,7 +13,7 @@
   <form id="registerForm"><input id="playerName" maxlength="30" placeholder="プレイヤー名" required><button class="primary">プレイヤーを登録</button></form>
   <div class="section-title">登録プレイヤー一覧</div><p class="muted small">新しく登録したプレイヤーが上に表示されます。</p>
   <div id="players" class="players"></div>
-  <div class="admin-box"><strong>共有データの更新について</strong><p class="muted small">登録・編集内容はこの端末に自動保存されます。全員に共有するには、凸状況一覧をPDFとして保存し、管理者に送ってください。管理者がGitHubの data/players.json を更新すると、全員の画面に反映されます。</p><button id="exportBtn" class="primary">凸状況一覧をPDFで保存（管理者へ提出）</button><p id="syncStatus" class="muted small" role="status">共有データを読み込み中…</p></div>
+  <div class="admin-box"><strong>保存について</strong><p class="muted small">登録・編集内容は、この端末のブラウザ内に自動保存されます。PDFやファイルのダウンロードは行いません。</p><p id="syncStatus" class="muted small" role="status">保存データを読み込み中…</p></div>
 </section>
 <section id="status" hidden>
   <div class="status-head"><h1>凸状況管理</h1><select id="playerSelect" aria-label="プレイヤー"></select></div>
@@ -24,7 +24,6 @@
   <button id="back" class="secondary">プレイヤー一覧に戻る</button>
 </section>
 </main>
-<div id="printReport"></div>
 <footer>NANAORI HUB · GitHub共有運用版</footer>
 <script src="app.js"></script>
 </body></html>

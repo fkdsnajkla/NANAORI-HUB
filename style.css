@@ -2,3 +2,4 @@
 
 #printReport{display:none}
 @media print{body{background:#fff;color:#111}header,nav,#home,#status,footer{display:none!important}#printReport{display:block;padding:10mm;font-size:10pt}.print-player{break-inside:avoid;border-top:1px solid #bbb;padding:8px 0}.print-player h2{font-size:16pt;margin:8px 0}.print-player h3{font-size:11pt;margin:6px 0 2px}.print-counts{line-height:1.7;margin:0 0 8px}}
+@media print { body { display: none !important; } }
