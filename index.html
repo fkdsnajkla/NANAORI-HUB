@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NANAORI HUB</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="brand">NANAORI HUB</div><p>ナナオリの情報を、ここに。</p><span class="tag">PROTOTYPE</span></header>
+<main>
+<nav><button id="homeTab" class="active">ホーム</button><button id="statusTab">凸状況</button></nav>
+<section id="home">
+  <h1>プレイヤー登録</h1><p class="muted">プレイヤー名を登録して凸状況を管理</p>
+  <form id="registerForm"><input id="playerName" maxlength="30" placeholder="プレイヤー名" required><button class="primary">プレイヤーを登録</button></form>
+  <div class="section-title">登録プレイヤー一覧</div><p class="muted small">新しく登録したプレイヤーが上に表示されます。</p>
+  <div id="players" class="players"></div>
+</section>
+<section id="status" hidden>
+  <div class="status-head"><h1>凸状況管理</h1><select id="playerSelect" aria-label="プレイヤー"></select></div>
+  <div class="switch"><button data-rarity="SSR" class="chosen">SSR</button><button data-rarity="SR">SR</button></div>
+  <input id="search" placeholder="キャラクター名で検索">
+  <p class="muted small">キャラクターごとに＋・−で凸数を設定（0〜10凸）</p>
+  <div id="characters" class="characters"></div>
+  <button id="back" class="secondary">プレイヤー一覧に戻る</button>
+</section>
+</main>
+<footer>NANAORI HUB · 試作プレビュー</footer>
+<script src="app.js"></script>
+</body></html>
